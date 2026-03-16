@@ -1,0 +1,40 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Plan",
+    "price": 20,
+    "duration": "month",
+    "features": [
+      "Access to gym equipment",
+      "Locker facility",
+      "1 group class per week",
+      "Free fitness consultation"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Standard Plan",
+    "price": 40,
+    "duration": "month",
+    "features": [
+      "Access to all gym equipment",
+      "Locker facility",
+      "3 group classes per week",
+      "Free fitness consultation",
+      "Diet plan guidance"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium Plan",
+    "price": 70,
+    "duration": "month",
+    "features": [
+      "Unlimited gym access",
+      "Personal trainer",
+      "Unlimited group classes",
+      "Custom diet plan",
+      "Spa & sauna access"
+    ]
+  }
+]
