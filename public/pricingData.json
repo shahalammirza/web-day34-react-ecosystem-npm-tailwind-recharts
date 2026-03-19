@@ -4,6 +4,7 @@
     "name": "Basic Plan",
     "price": 20,
     "duration": "month",
+    "description": "Perfect for beginners who want to start their fitness journey.",
     "features": [
       "Access to gym equipment",
       "Locker facility",
@@ -15,7 +16,9 @@
     "id": 2,
     "name": "Standard Plan",
     "price": 40,
+    "popular": true,
     "duration": "month",
+    "description": "Great for regular members who want more flexibility and classes.",
     "features": [
       "Access to all gym equipment",
       "Locker facility",
@@ -29,6 +32,7 @@
     "name": "Premium Plan",
     "price": 70,
     "duration": "month",
+    "description": "Best for advanced users who want full support and premium facilities.",
     "features": [
       "Unlimited gym access",
       "Personal trainer",
